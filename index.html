@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AVS° STUDIOS is an independent creative production studio based in Mumbai, India. Photography, videography and creative production.">
+<meta name="theme-color" content="#111111">
+<title>AVS° STUDIOS — Creative Production</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --black:#111111;
+  --white:#f5f3ed;
+  --lime:#d5ff43;
+  --purple:#7955c9;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--white);
+  color:var(--black);
+  font-family:'DM Sans',sans-serif;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:90%;max-width:1250px;margin:auto}
+
+/* NAVIGATION */
+nav{
+  position:sticky;top:0;z-index:10;
+  background:rgba(245,243,237,.94);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid #ddd;
+}
+.nav-inner{
+  min-height:75px;
+  display:flex;align-items:center;
+  justify-content:space-between;
+}
+.logo{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;font-size:23px;
+  letter-spacing:-1.5px;
+}
+.logo span{color:var(--purple)}
+.nav-links{display:flex;gap:27px;font-size:12px}
+.nav-links a:hover{color:#7955c9}
+.menu{display:none;background:none;border:0;font-size:25px}
+
+/* HERO */
+.hero{
+  min-height:690px;
+  background:var(--black);
+  color:var(--white);
+  padding:100px 0 55px;
+  display:flex;align-items:center;
+}
+.eyebrow{
+  color:var(--lime);
+  letter-spacing:3px;
+  font-size:11px;font-weight:700;
+}
+.hero h1{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(65px,11vw,145px);
+  line-height:.86;
+  letter-spacing:-9px;
+  margin:38px 0;
+  max-width:1050px;
+}
+.hero h1 span{color:var(--lime)}
+.hero-bottom{
+  display:flex;justify-content:space-between;
+  align-items:end;gap:30px;
+}
+.hero-bottom p{
+  color:#aaa;max-width:400px;
+  font-size:14px;line-height:1.8;
+}
+.cta{
+  display:inline-block;
+  background:var(--lime);color:var(--black);
+  padding:16px 23px;
+  font-size:12px;font-weight:800;
+  letter-spacing:1px;
+  transition:.2s;
+}
+.cta:hover{background:white;transform:translateY(-3px)}
+.scroll{
+  margin-top:80px;padding-top:18px;
+  border-top:1px solid #444;
+  display:flex;justify-content:space-between;
+  color:#777;font-size:10px;letter-spacing:2px;
+}
+
+/* GENERAL */
+section{padding:110px 0}
+.section-label{
+  font-size:11px;font-weight:700;
+  letter-spacing:3px;color:#7955c9;
+  margin-bottom:25px;
+}
+.section-title{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(40px,7vw,85px);
+  line-height:.98;letter-spacing:-4px;
+}
+.intro{
+  max-width:590px;
+  font-size:16px;line-height:1.9;color:#666;
+  margin-top:28px;
+}
+
+/* ABOUT */
+.about{background:var(--white)}
+.about-grid{
+  display:grid;grid-template-columns:1.3fr 1fr;
+  gap:70px;align-items:end;
+}
+.about-note{
+  border-left:3px solid var(--lime);
+  padding:20px 25px;
+  font-size:15px;line-height:1.9;
+}
+
+/* SERVICES */
+.services{background:#e9e7df}
+.service-list{margin-top:55px;border-top:1px solid #bbb}
+.service{
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;
+  padding:25px 5px;
+  border-bottom:1px solid #bbb;
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(22px,4vw,38px);
+  transition:.2s;
+}
+.service:hover{padding-left:15px;color:#7955c9}
+.service small{
+  font-family:'DM Sans',sans-serif;
+  font-size:11px;color:#888;
+}
+
+/* WORK */
+.work{background:var(--black);color:var(--white)}
+.work .section-label{color:var(--lime)}
+.work-intro{color:#aaa;margin-top:20px;line-height:1.8}
+.gallery{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:18px;margin-top:55px;
+}
+.project{
+  min-height:300px;
+  display:flex;flex-direction:column;
+  justify-content:space-between;
+  padding:25px;
+  overflow:hidden;
+}
+.project:nth-child(1){
+  background:linear-gradient(135deg,#333,#776b58);
+}
+.project:nth-child(2){
+  background:linear-gradient(135deg,#343b43,#111820);
+}
+.project:nth-child(3){
+  background:linear-gradient(135deg,#51416d,#211d32);
+}
+.project:nth-child(4){
+  background:linear-gradient(135deg,#75614b,#30251e);
+}
+.project .number{font-size:11px;letter-spacing:2px}
+.project h3{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:30px;
+}
+.project p{font-size:11px;color:#ddd;margin-top:5px}
+.work-note{font-size:11px;color:#999;margin-top:22px}
+
+/* FOUNDERS */
+.founders{background:var(--white)}
+.founder-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:14px;margin-top:55px;
+}
+.founder{
+  border:1px solid #ddd;padding:25px;
+  min-height:210px;display:flex;
+  flex-direction:column;justify-content:space-between;
+}
+.founder .initial{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:45px;color:#7955c9;
+}
+.founder h3{font-size:20px}
+.founder p{font-size:12px;color:#777;margin-top:8px;line-height:1.6}
+
+/* CONTACT */
+.contact{
+  background:var(--lime);
+  padding:110px 0;
+}
+.contact h2{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(55px,10vw,115px);
+  line-height:.9;letter-spacing:-7px;
+}
+.contact p{margin:30px 0;font-size:14px}
+.contact-links{
+  display:flex;gap:12px;flex-wrap:wrap;
+}
+.contact-links a{
+  border:1px solid var(--black);
+  padding:15px 22px;
+  font-size:12px;font-weight:700;
+  transition:.2s;
+}
+.contact-links a:hover{
+  background:var(--black);color:var(--lime);
+}
+
+/* FOOTER */
+footer{
+  background:var(--black);color:white;
+  padding:35px 0;
+}
+.footer-inner{
+  display:flex;justify-content:space-between;
+  align-items:center;gap:20px;
+  font-size:11px;color:#999;
+}
+.footer-logo{font-size:19px;color:white;font-weight:700}
+.footer-logo span{color:var(--lime)}
+
+@media(max-width:700px){
+  .nav-inner{min-height:65px}
+  .menu{display:block;color:var(--black)}
+  .nav-links{
+    display:none;position:absolute;
+    top:65px;left:0;width:100%;
+    background:var(--white);
+    padding:25px 5%;
+    flex-direction:column;gap:22px;
+    border-bottom:1px solid #ddd;
+  }
+  .nav-links.open{display:flex}
+  .hero{min-height:650px;padding:90px 0 35px}
+  .hero h1{letter-spacing:-5px;font-size:clamp(62px,14vw,100px)}
+  .hero-bottom{align-items:flex-start;flex-direction:column}
+  .scroll{margin-top:60px}
+  section{padding:80px 0}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .section-title{letter-spacing:-2px}
+  .gallery{grid-template-columns:1fr}
+  .project{min-height:250px}
+  .founder-grid{grid-template-columns:1fr}
+  .contact h2{letter-spacing:-4px}
+  .footer-inner{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <div class="container nav-inner">
+  <a class="logo" href="#home">AVS<span>°</span> STUDIOS</a>
+  <button class="menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+  <div class="nav-links">
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#services">SERVICES</a>
+   <a href="#work">WORK</a>
+   <a href="#founders">FOUNDERS</a>
+   <a href="#contact">CONTACT</a>
+  </div>
+ </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="eyebrow">INDEPENDENT CREATIVE PRODUCTION STUDIO · MUMBAI, INDIA</div>
+  <h1>EVERY FRAME<br>HAS A <span>PURPOSE.</span></h1>
+  <div class="hero-bottom">
+   <p>We create visuals, capture stories and bring ideas to life through photography, film and creative production.</p>
+   <a class="cta" href="#work">EXPLORE OUR WORK ↗</a>
+  </div>
+  <div class="scroll">
+   <span>AVS° STUDIOS</span>
+   <span>SCROLL TO EXPLORE ↓</span>
+   <span>19°04' N · MUMBAI</span>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="container about-grid">
+  <div>
+   <div class="section-label">01 / WHO WE ARE</div>
+   <h2 class="section-title">Ideas into<br>visual stories.</h2>
+   <p class="intro">AVS° STUDIOS is an independent creative production studio based in Mumbai, India. We work across photography, videography and post-production to create meaningful visual experiences.</p>
+  </div>
+  <div class="about-note">
+   We believe good visuals do more than look good. They communicate, connect and leave an impression. Every project starts with an idea and grows through creative collaboration.
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-label">02 / WHAT WE DO</div>
+  <h2 class="section-title">Made to<br>make an impact.</h2>
+  <div class="service-list">
+   <div class="service"><span>Photography</span><small>01 / STILL</small></div>
+   <div class="service"><span>Videography</span><small>02 / MOTION</small></div>
+   <div class="service"><span>Video Editing</span><small>03 / POST</small></div>
+   <div class="service"><span>Brand Films & Ads</span><small>04 / COMMERCIAL</small></div>
+   <div class="service"><span>Social Media Content</span><small>05 / DIGITAL</small></div>
+   <div class="service"><span>Weddings & Events</span><small>06 / STORIES</small></div>
+   <div class="service"><span>Product Shoots</span><small>07 / PRODUCT</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="container">
+  <div class="section-label">03 / SELECTED WORK</div>
+  <h2 class="section-title">Frames worth<br>remembering.</h2>
+  <p class="work-intro">A growing collection of visual stories, creative experiments and productions.</p>
+  <div class="gallery">
+   <article class="project">
+    <span class="number">PROJECT 01 / STILL</span>
+    <div><h3>Photography</h3><p>People · Places · Products</p></div>
+   </article>
+   <article class="project">
+    <span class="number">PROJECT 02 / MOTION</span>
+    <div><h3>Film Production</h3><p>Stories · Cinematography</p></div>
+   </article>
+   <article class="project">
+    <span class="number">PROJECT 03 / CONCEPT</span>
+    <div><h3>Creative Direction</h3><p>Ideas · Visual Identity</p></div>
+   </article>
+   <article class="project">
+    <span class="number">PROJECT 04 / EVENTS</span>
+    <div><h3>Wedding Stories</h3><p>Celebrations · Memories</p></div>
+   </article>
+  </div>
+  <p class="work-note">PORTFOLIO PREVIEW · ORIGINAL PROJECT PHOTOGRAPHS AND FILMS WILL BE ADDED HERE.</p>
+ </div>
+</section>
+
+<section class="founders" id="founders">
+ <div class="container">
+  <div class="section-label">04 / THE PEOPLE BEHIND IT</div>
+  <h2 class="section-title">Three minds.<br>One vision.</h2>
+  <div class="founder-grid">
+   <article class="founder">
+    <div class="initial">V.</div>
+    <div><h3>Vedant</h3><p>Creative Direction<br>Photography · Post-production</p></div>
+   </article>
+   <article class="founder">
+    <div class="initial">A.</div>
+    <div><h3>Atharva</h3><p>Videography<br>Film Production</p></div>
+   </article>
+   <article class="founder">
+    <div class="initial">S.</div>
+    <div><h3>Sankalp</h3><p>Wedding Photography<br>Events</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container">
+  <div class="section-label">05 / LET'S CREATE SOMETHING</div>
+  <h2>HAVE AN<br>IDEA IN<br>MIND?</h2>
+  <p>Let's turn it into something worth seeing.</p>
+  <div class="contact-links">
+   <a href="https://wa.me/91YOURNUMBER" target="_blank">WHATSAPP ↗</a>
+   <a href="https://instagram.com/the_avstudios" target="_blank">INSTAGRAM ↗</a>
+   <a href="mailto:avsstudios10@gmail.com">EMAIL ↗</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-inner">
+  <div class="footer-logo">AVS<span>°</span> STUDIOS</div>
+  <span>INDEPENDENT CREATIVE PRODUCTION · MUMBAI, INDIA</span>
+  <span>© 2026 AVS° STUDIOS</span>
+ </div>
+</footer>
+
+</body>
+</html>
